@@ -1,0 +1,20 @@
+{
+  "name": "3d-website-builder",
+  "description": "Build 3D websites: a live, interactive three.js scene around a real page, for a product, brand or business. Starts from eight open-source MotionSites designs and their full build prompts, with guides for models, light, camera and speed.",
+  "version": "1.0.0",
+  "author": {
+    "name": "MotionSites",
+    "url": "https://motionsites.ai"
+  },
+  "homepage": "https://motionsites.ai/?utm_source=github&utm_medium=3d-website-builder",
+  "keywords": [
+    "3d website",
+    "threejs",
+    "webgl",
+    "web design",
+    "landing page",
+    "product page",
+    "skill"
+  ],
+  "license": "MIT"
+}

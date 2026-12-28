@@ -1,0 +1,20 @@
+{
+  "name": "3d-website-builder-skill",
+  "description": "A free agent skill from MotionSites: build 3D websites.",
+  "owner": {
+    "name": "MotionSites",
+    "url": "https://motionsites.ai"
+  },
+  "plugins": [
+    {
+      "name": "3d-website-builder",
+      "source": "./plugins/3d-website-builder",
+      "description": "Build 3D websites: a live, interactive three.js scene around a real page, for a product, brand or business. Starts from eight open-source MotionSites designs and their full build prompts.",
+      "author": {
+        "name": "MotionSites"
+      },
+      "homepage": "https://motionsites.ai/?utm_source=github&utm_medium=3d-website-builder",
+      "category": "design"
+    }
+  ]
+}
